@@ -16,14 +16,14 @@ Initial backend scaffold for the FRAM risk analytics platform.
 ## Local run
 
 ```bash
-cd /Users/surindersingh/Documents/volaris
+cd /Users/deepindersingh/Documents/volaris
 python -m venv .venv
 .venv/bin/pip install -r backend/requirements.txt
 .venv/bin/python -m uvicorn backend.main:app --reload
 ```
 
 ```bash
-cd /Users/surindersingh/Documents/volaris/frontend
+cd /Users/deepindersingh/Documents/volaris/frontend
 npm install
 cp .env.example .env
 npm run dev
@@ -51,15 +51,15 @@ npm run dev
 
 ## Deployment
 
-- Backend: [render.yaml](/Users/surindersingh/Documents/volaris/render.yaml:1) is included for a basic Render web service deploy from `backend/`.
-- Frontend: [frontend/vercel.json](/Users/surindersingh/Documents/volaris/frontend/vercel.json:1) and [frontend/.env.example](/Users/surindersingh/Documents/volaris/frontend/.env.example:1) are included for a Vercel-hosted Vite app.
+- Backend: [render.yaml](/Users/deepindersingh/Documents/volaris/render.yaml:1) is included for a basic Render web service deploy from `backend/`.
+- Frontend: [frontend/vercel.json](/Users/deepindersingh/Documents/volaris/frontend/vercel.json:1) and [frontend/.env.example](/Users/deepindersingh/Documents/volaris/frontend/.env.example:1) are included for a Vercel-hosted Vite app.
 - Set `VITE_API_BASE_URL` in the frontend environment to your deployed backend URL.
 
 ### Render backend checklist
 
 1. Push the repository to GitHub.
 2. In Render, create a new `Web Service` from the repo.
-3. Confirm Render picks up [render.yaml](/Users/surindersingh/Documents/volaris/render.yaml:1).
+3. Confirm Render picks up [render.yaml](/Users/deepindersingh/Documents/volaris/render.yaml:1).
 4. Verify the service root is `backend/`.
 5. Verify the build command is `pip install -r requirements.txt`.
 6. Verify the start command is `uvicorn main:app --host 0.0.0.0 --port $PORT`.
@@ -70,7 +70,7 @@ npm run dev
 
 1. In Vercel, import the same repository.
 2. Set the project root to `frontend/` if Vercel does not infer it automatically.
-3. Confirm [frontend/vercel.json](/Users/surindersingh/Documents/volaris/frontend/vercel.json:1) is being used.
+3. Confirm [frontend/vercel.json](/Users/deepindersingh/Documents/volaris/frontend/vercel.json:1) is being used.
 4. Add `VITE_API_BASE_URL` in the Vercel environment settings and point it to the deployed Render backend URL.
 5. Redeploy after saving the environment variable.
 6. Open the deployed frontend and verify the dashboard loads without CORS or network errors.
